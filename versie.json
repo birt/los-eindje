@@ -1,8 +1,8 @@
 {
-  "code": 6,
-  "naam": "1.5",
-  "bestand": "los-eindje-1.5.apk",
-  "grootte": 1465427,
-  "sha256": "052859e66fe5a7ed8fe0cf6cc61740b3fee2bdb082b925761935dc9d91434c2a",
-  "nieuw": "Vier nieuwe knopen: truckerssteek, zeppelinsteek, buntline hitch en rolling hitch om een touw. Verbeterd: de tekening van de rolling hitch om een paal. Die liet eerst de versie voor een touw zien."
+  "code": 7,
+  "naam": "1.6",
+  "bestand": "los-eindje-1.6.apk",
+  "grootte": 1494170,
+  "sha256": "4f2f24a9af9dd8d83b41d22f93c4a6f58b6f4529b38ae68babc1b7e6e8a9ca4e",
+  "nieuw": "Foto erbij van de rondtorn met twee halve steken. De knopen zelf zijn niet veranderd."
 }
