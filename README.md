@@ -2,7 +2,7 @@
 
 Een app voor Android om knopen te leren, zonder internet.
 
-**[Download versie 1.3](https://raw.githubusercontent.com/birt/los-eindje/main/los-eindje-1.3.apk)** (Android 7 of nieuwer)
+**[Download versie 1.4](https://raw.githubusercontent.com/birt/los-eindje/main/los-eindje-1.4.apk)** (Android 7 of nieuwer)
 
 De app gaat alleen op internet als je op Update drukt. Dan leest hij `versie.json`, haalt de nieuwe versie op en controleert die voor Android ze installeert.
 
