@@ -2,7 +2,7 @@
 
 Een app voor Android om knopen te leren, zonder internet.
 
-**[Download versie 1.1](https://raw.githubusercontent.com/birt/los-eindje/main/los-eindje-1.1.apk)** (Android 7 of nieuwer)
+**[Download versie 1.2](https://raw.githubusercontent.com/birt/los-eindje/main/los-eindje-1.2.apk)** (Android 7 of nieuwer)
 
 De app gaat alleen op internet als je op Update drukt. Dan leest hij `versie.json`, haalt de nieuwe versie op en controleert die voor Android ze installeert.
 
@@ -27,3 +27,9 @@ Alle foto's komen van Wikimedia Commons en zijn verkleind.
 | [Barb. Schotstek 08.jpg](https://commons.wikimedia.org/wiki/File:Barb._Schotstek_08.jpg) | Der Barbar | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | [Water-knot-webbing-loose-ABOK-296.jpg](https://commons.wikimedia.org/wiki/File:Water-knot-webbing-loose-ABOK-296.jpg) | David J. Fred (Dfred) | [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5) |
 | [Barb.01 Würgeknoten Ashley 1249.jpg](https://commons.wikimedia.org/wiki/File:Barb.01_W%C3%BCrgeknoten_Ashley_1249.jpg) | Der Barbar | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| [Knoten ankerstich.JPG](https://commons.wikimedia.org/wiki/File:Knoten_ankerstich.JPG) | Jiver | vrij gebruik |
+| [Doppelter Schotstek.jpg](https://commons.wikimedia.org/wiki/File:Doppelter_Schotstek.jpg) | Markus Bärlocher | publiek domein |
+| [Belegen auf der Klampe.jpg](https://commons.wikimedia.org/wiki/File:Belegen_auf_der_Klampe.jpg) | Markus Bärlocher | publiek domein |
+| [Barb. Kreuzknoten LüR RüL 01.jpg](https://commons.wikimedia.org/wiki/File:Barb._Kreuzknoten_L%C3%BCR_R%C3%BCL_01.jpg) | Der Barbar | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| [Klettern prusikknoten 3 wicklungen gross.jpg](https://commons.wikimedia.org/wiki/File:Klettern_prusikknoten_3_wicklungen_gross.jpg) | Thomas Gehrlein | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) |
+| [Barb09a.Spierenstich (Verbindung von 2 Seilen) Ashley 293, 1414 (Vorderseite).jpg](https://commons.wikimedia.org/wiki/File:Barb09a.Spierenstich_(Verbindung_von_2_Seilen)_Ashley_293,_1414_(Vorderseite).jpg) | Der Barbar | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
