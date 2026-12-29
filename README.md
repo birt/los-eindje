@@ -2,7 +2,7 @@
 
 Een app voor Android om knopen te leren, zonder internet.
 
-**[Download versie 1.4](https://raw.githubusercontent.com/birt/los-eindje/main/los-eindje-1.4.apk)** (Android 7 of nieuwer)
+**[Download versie 1.5](https://raw.githubusercontent.com/birt/los-eindje/main/los-eindje-1.5.apk)** (Android 7 of nieuwer)
 
 De app gaat alleen op internet als je op Update drukt. Dan leest hij `versie.json`, haalt de nieuwe versie op en controleert die voor Android ze installeert.
 
@@ -40,3 +40,5 @@ Alle foto's komen van Wikimedia Commons en zijn verkleind.
 | [Barb. HK links über rechts 02.jpg](https://commons.wikimedia.org/wiki/File:Barb._HK_links_%C3%BCber_rechts_02.jpg) | Der Barbar | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | [Overhand-slip-noose.png](https://commons.wikimedia.org/wiki/File:Overhand-slip-noose.png) | Buz11 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | [Overhand-slip-noose.png](https://commons.wikimedia.org/wiki/File:Overhand-slip-noose.png) | Buz11 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| [ZeppelinBagi.JPG](https://commons.wikimedia.org/wiki/File:ZeppelinBagi.JPG) | Cobanyastigi | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
+| [RollingHitch-ABOK-1734.jpg](https://commons.wikimedia.org/wiki/File:RollingHitch-ABOK-1734.jpg) | David J. Fred | [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5) |

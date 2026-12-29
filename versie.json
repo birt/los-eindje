@@ -1,8 +1,8 @@
 {
-  "code": 5,
-  "naam": "1.4",
-  "bestand": "los-eindje-1.4.apk",
-  "grootte": 1313729,
-  "sha256": "5de21ea874c51647e96c2d0f274a76517e56abf6fd089ac2691a727b33e1cef0",
-  "nieuw": "Elke knoop opent op stap 1, en je kunt kiezen per categorie, zoals In huis, Kamperen, Op het water en Klimmen."
+  "code": 6,
+  "naam": "1.5",
+  "bestand": "los-eindje-1.5.apk",
+  "grootte": 1465427,
+  "sha256": "052859e66fe5a7ed8fe0cf6cc61740b3fee2bdb082b925761935dc9d91434c2a",
+  "nieuw": "Vier nieuwe knopen: truckerssteek, zeppelinsteek, buntline hitch en rolling hitch om een touw. Verbeterd: de tekening van de rolling hitch om een paal. Die liet eerst de versie voor een touw zien."
 }
